@@ -32,7 +32,7 @@ body:
     attributes:
       label: Version
       description: The release or commit you're running, if you know it.
-      placeholder: A release such as v1.2.0, or a commit
+      placeholder: A release tag, or a commit
     validations:
       required: false
   - type: textarea
