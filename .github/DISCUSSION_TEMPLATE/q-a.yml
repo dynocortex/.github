@@ -1,0 +1,50 @@
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Found a security problem? Don't post it here.** Write to security@dynocortex.com instead. How we handle reports is in the [security policy](https://github.com/dynocortex/OpenExecutive/blob/main/SECURITY.md).
+
+        Please leave out passwords, keys, tokens and your company's own data. Everything here is public.
+  - type: checkboxes
+    id: not-security
+    attributes:
+      label: Before you post
+      options:
+        - label: This isn't a security problem. Those go to security@dynocortex.com, never here.
+          required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options:
+        - Installing and running it
+        - Running it for a team
+        - Sign-in and access
+        - AI models
+        - Agents and their answers
+        - The ERP connection
+        - Chat, mail and documents
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: The release or commit you're running, if you know it.
+      placeholder: A release tag, or a commit
+    validations:
+      required: false
+  - type: textarea
+    id: question
+    attributes:
+      label: Your question
+    validations:
+      required: true
+  - type: textarea
+    id: tried
+    attributes:
+      label: What you've tried
+      description: The steps, the settings and what happened, with any logs. Remove secrets first.
+    validations:
+      required: false
