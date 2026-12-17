@@ -29,7 +29,7 @@ Its AI agents answer questions from your own books, watch for what needs attenti
 - **Try the demo** on a demo company, for free: [dynocortex.com/try](https://www.dynocortex.com/try/)
 - **Install it on a laptop:** [the Windows guide](https://github.com/orgs/dynocortex/discussions/3)
 - **Learn it:** [the User Guide](https://www.dynocortex.com/docs/user-guide/)
-- **See how it's built:** [the architecture](https://www.dynocortex.com/community/architecture/)
+- **See how it's built:** [the architecture](https://www.dynocortex.com/docs/developers/architecture/)
 
 ## Trust and security
 
